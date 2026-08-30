@@ -1,0 +1,7 @@
+{
+  "name": "AI Watermark Forensic Analyzer",
+  "description": "AI-Powered Digital Watermark Forensic System for Detection, Reconstruction, and Ownership Verification using DCT analysis and CNN recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
